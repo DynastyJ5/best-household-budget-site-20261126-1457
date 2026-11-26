@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKeluarga — Anggaran Rumah Tangga</title>
+<meta name="description" content="DompetKeluarga: dasbor anggaran rumah tangga Keluarga Hartono — pemasukan, pengeluaran, anggaran per kategori, tabungan, dan laporan bulanan.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/"><span class="brand-mark">◈</span> Dompet<span>Keluarga</span></a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-nav="home">Beranda</a>
+      <a href="#/transaksi" data-nav="transaksi">Transaksi</a>
+      <a href="#/anggaran" data-nav="anggaran">Anggaran</a>
+      <a href="#/tujuan" data-nav="tujuan">Tujuan</a>
+      <a href="#/laporan" data-nav="laporan">Laporan</a>
+    </nav>
+    <div class="month-pick">
+      <label for="month">Bulan</label>
+      <select id="month"></select>
+    </div>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="foot">
+  <div class="wrap">
+    <p><strong>DompetKeluarga</strong> — anggaran rumah tangga Keluarga Hartono, Jakarta. Semua angka tersimpan di peramban Anda sendiri (localStorage); tidak ada data yang dikirim ke mana pun.</p>
+    <p class="foot-note">Angka contoh bulan November 2026. Tambah, ubah, dan hapus transaksi sesuka Anda — dasbor, anggaran, tujuan, dan laporan ikut berubah.</p>
+  </div>
+</footer>
+</body>
+</html>
